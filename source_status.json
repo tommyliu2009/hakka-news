@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 05:05",
+ "updated": "2026-12-01 05:09",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -39,19 +39,19 @@
   },
   "官方/中央社索引 (site:gov.tw)": {
    "ok": true,
-   "note": "候選 68 則"
+   "note": "候選 65 則"
   },
   "官方/中央社索引 (site:cna.com.tw)": {
-   "ok": false,
-   "note": "候選 0 則"
+   "ok": true,
+   "note": "候選 5 則"
   },
   "官方/中央社索引 (site:hakka.gov.tw)": {
    "ok": true,
-   "note": "候選 19 則"
+   "note": "候選 16 則"
   },
   "官方/中央社索引 (site:gov.taipei)": {
    "ok": true,
-   "note": "候選 1 則"
+   "note": "候選 10 則"
   },
   "索引 ntpc.gov.tw": {
    "ok": true,
@@ -75,11 +75,11 @@
   },
   "索引 klcg.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 hccg.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 hsinchu.gov.tw": {
    "ok": true,
@@ -123,7 +123,7 @@
   },
   "索引 taitung.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 1"
   },
   "索引 penghu.gov.tw": {
    "ok": true,
@@ -151,11 +151,11 @@
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "41 則"
+   "note": "18 則"
   },
   "_原文無法讀取的網站（未收錄）": {
-   "ok": false,
-   "note": "www.moc.gov.tw 1則(HTTP 403)"
+   "ok": true,
+   "note": ""
   }
  }
 }
