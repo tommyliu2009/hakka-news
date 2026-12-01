@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""由 news_db.json 產生 data.js。只輸出已有合格摘要（summary_ok 且 50～200 字）的項目。"""
+"""由 news_db.json 產生 data.js。只輸出已有合格摘要（summary_ok 且 50～200 字）的項目。示例／範例／示範稿一律不上線。"""
 import json
 import sys
 
@@ -21,8 +21,9 @@ for key, v in db.items():
         continue
     if v.get('category') not in CATS:
         sys.exit('欄目不在網站分類：' + v.get('title', key))
-    if v.get('sample') and ('【範例】' not in v.get('title', '') or '範例' not in summary):
-        sys.exit('範例稿缺少標示：' + v.get('title', key))
+    if news_filter.is_sample_item(v):
+        skipped += 1
+        continue
     id_ = v.get('id') or key
     item = {
         'id': id_,
@@ -31,13 +32,10 @@ for key, v in db.items():
         'category': v['category'],
         'unit': v['unit'],
         'summary': summary,
-        'sample': bool(v.get('sample')),
-        'url': v.get('url') or ('article.html#' + id_),
+        'url': v.get('url') or ('index.html#' + v['category']),
     }
     if v.get('topic'):
         item['topic'] = v['topic']
-    if item['sample']:
-        item['url'] = 'article.html#' + id_
     items.append(item)
 items.sort(key=lambda v: (v['date'], v['id']), reverse=True)
 open('data.js', 'w').write(

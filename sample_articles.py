@@ -68,6 +68,7 @@ RAW = [
 ]
 
 def main():
+    raise SystemExit('已停止寫入範例稿：範例／示例／示範稿不得上線。請不要執行 sample_articles.py。')
     start = dt.date(2026, 10, 10)
     db = {}
     seen = set()

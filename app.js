@@ -2,18 +2,22 @@ const ORDER = window.HGNN.ORDER, DEK = window.HGNN.DEK;
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const esc = s => (s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const N = [...(window.NEWS || [])].sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.id || '').localeCompare(a.id || ''));
+const N = [...(window.NEWS || [])].filter(n => {
+  if (n && n.sample) return false;
+  const title = (n && n.title) || '';
+  if (/【\s*(?:示例|範例|示範|sample|demo)\s*】/i.test(title)) return false;
+  return true;
+}).sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.id || '').localeCompare(a.id || ''));
 let cat = '首頁', unit = '', shown = 3, booted = false;
 
 const upd = $('#upd');
-if (upd) upd.textContent = '資料更新：' + (window.UPDATED || '尚無') + (N.length && N.every(n => n.sample) ? '（展示樣本）' : '');
+if (upd) upd.textContent = '資料更新：' + (window.UPDATED || '尚無');
 
-const hrefOf = n => n.sample ? 'article.html#' + encodeURIComponent(n.id) : n.url;
-const srcText = n => n.sample ? '閱讀範例說明' : '原始連結';
-const srcAttrs = n => n.sample ? '' : ' target="_blank" rel="noopener noreferrer"';
+const hrefOf = n => n.url;
+const srcText = n => '原始連結';
+const srcAttrs = n => ' target="_blank" rel="noopener noreferrer"';
 const meta = n => {
-  const badge = n.sample ? '<span class="badge-sample">虛構情境</span>' : '';
-  return `<div class="meta">${badge}<span class="tag" data-cat="${esc(n.category)}">${esc(n.category)}</span><span class="unit">${esc(n.unit)}</span><time datetime="${esc(n.date)}">${esc(n.date)}</time></div>`;
+  return `<div class="meta"><span class="tag" data-cat="${esc(n.category)}">${esc(n.category)}</span><span class="unit">${esc(n.unit)}</span><time datetime="${esc(n.date)}">${esc(n.date)}</time></div>`;
 };
 const card = (n, cls = 'card') => `<article class="${cls}">${meta(n)}<h3><a href="${esc(hrefOf(n))}"${srcAttrs(n)}>${esc(n.title)}</a></h3><p class="sum">${esc(n.summary)}</p><button type="button" class="tog" aria-expanded="false">展開摘要</button><a class="src" href="${esc(hrefOf(n))}"${srcAttrs(n)}>${srcText(n)}</a></article>`;
 
@@ -23,7 +27,7 @@ function side() {
     units[n.category] = units[n.category] || {};
     units[n.category][n.unit] = (units[n.category][n.unit] || 0) + 1;
   });
-  let h = '<div class="box"><h3>關於本站</h3><p>新聞摘要依公開原文整理，並附原始連結；標示「虛構情境」的卡片是版面範例，不是新聞。</p><p><a href="about.html">閱讀宗旨與編輯原則</a></p></div>';
+  let h = '<div class="box"><h3>關於本站</h3><p>新聞摘要依公開原文整理，並附原始連結。</p><p><a href="about.html">閱讀宗旨與編輯原則</a></p></div>';
   h += '<div class="box"><h3>來源單位</h3>';
   h += ORDER.filter(c => units[c]).map(c => {
     const list = Object.entries(units[c]).sort((a, b) => b[1] - a[1]).map(([u, k]) =>
