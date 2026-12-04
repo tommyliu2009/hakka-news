@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 05:07",
+ "updated": "2026-12-05 05:02",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -35,19 +35,23 @@
   },
   "中央社-生活": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 1"
+  },
+  "Google News site:gov.tw 客家": {
+   "ok": false,
+   "note": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q="
   },
   "官方/中央社索引 (site:gov.tw)": {
    "ok": true,
-   "note": "候選 74 則"
+   "note": "候選 61 則"
   },
   "官方/中央社索引 (site:cna.com.tw)": {
    "ok": true,
-   "note": "候選 2 則"
+   "note": "候選 6 則"
   },
   "官方/中央社索引 (site:hakka.gov.tw)": {
    "ok": true,
-   "note": "候選 71 則"
+   "note": "候選 53 則"
   },
   "官方/中央社索引 (site:gov.taipei)": {
    "ok": true,
@@ -67,7 +71,7 @@
   },
   "索引 tainan.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 0"
   },
   "索引 kcg.gov.tw": {
    "ok": true,
@@ -99,7 +103,7 @@
   },
   "索引 yunlin.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 chiayi.gov.tw": {
    "ok": true,
@@ -111,7 +115,7 @@
   },
   "索引 pthg.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 1"
   },
   "索引 e-land.gov.tw": {
    "ok": true,
@@ -123,7 +127,7 @@
   },
   "索引 taitung.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 penghu.gov.tw": {
    "ok": true,
@@ -151,11 +155,11 @@
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "10 則"
+   "note": "7 則"
   },
   "_原文無法讀取的網站（未收錄）": {
-   "ok": false,
-   "note": "civil.yunlin.gov.tw 1則(HTTP 403)"
+   "ok": true,
+   "note": ""
   }
  }
 }
