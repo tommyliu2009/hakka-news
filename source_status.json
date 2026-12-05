@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 05:02",
+ "updated": "2026-12-06 05:03",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "中央社-政治": {
    "ok": true,
-   "note": "20 則，相關 0"
+   "note": "20 則，相關 1"
   },
   "中央社-社會": {
    "ok": true,
@@ -35,27 +35,23 @@
   },
   "中央社-生活": {
    "ok": true,
-   "note": "20 則，相關 1"
-  },
-  "Google News site:gov.tw 客家": {
-   "ok": false,
-   "note": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q="
+   "note": "20 則，相關 0"
   },
   "官方/中央社索引 (site:gov.tw)": {
    "ok": true,
-   "note": "候選 61 則"
+   "note": "候選 102 則"
   },
   "官方/中央社索引 (site:cna.com.tw)": {
    "ok": true,
-   "note": "候選 6 則"
+   "note": "候選 14 則"
   },
   "官方/中央社索引 (site:hakka.gov.tw)": {
    "ok": true,
-   "note": "候選 53 則"
+   "note": "候選 166 則"
   },
   "官方/中央社索引 (site:gov.taipei)": {
    "ok": true,
-   "note": "候選 5 則"
+   "note": "候選 3 則"
   },
   "索引 ntpc.gov.tw": {
    "ok": true,
@@ -63,7 +59,7 @@
   },
   "索引 tycg.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 taichung.gov.tw": {
    "ok": true,
@@ -71,7 +67,7 @@
   },
   "索引 tainan.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 2"
   },
   "索引 kcg.gov.tw": {
    "ok": true,
@@ -155,7 +151,7 @@
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "7 則"
+   "note": "12 則"
   },
   "_原文無法讀取的網站（未收錄）": {
    "ok": true,
