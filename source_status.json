@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 05:04",
+ "updated": "2026-12-09 04:59",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -39,27 +39,27 @@
   },
   "官方/中央社索引 (site:gov.tw)": {
    "ok": true,
-   "note": "候選 170 則"
+   "note": "候選 138 則"
   },
   "官方/中央社索引 (site:cna.com.tw)": {
    "ok": true,
-   "note": "候選 17 則"
+   "note": "候選 22 則"
   },
   "官方/中央社索引 (site:hakka.gov.tw)": {
    "ok": true,
-   "note": "候選 224 則"
+   "note": "候選 156 則"
   },
   "官方/中央社索引 (site:gov.taipei)": {
    "ok": true,
-   "note": "候選 5 則"
+   "note": "候選 2 則"
   },
   "索引 ntpc.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 4"
   },
   "索引 tycg.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 2"
   },
   "索引 taichung.gov.tw": {
    "ok": true,
@@ -83,7 +83,7 @@
   },
   "索引 hsinchu.gov.tw": {
    "ok": true,
-   "note": "相關 4"
+   "note": "相關 0"
   },
   "索引 miaoli.gov.tw": {
    "ok": true,
@@ -111,7 +111,7 @@
   },
   "索引 pthg.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 2"
   },
   "索引 e-land.gov.tw": {
    "ok": true,
@@ -119,7 +119,7 @@
   },
   "索引 hl.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 3"
   },
   "索引 taitung.gov.tw": {
    "ok": true,
@@ -131,7 +131,7 @@
   },
   "索引 kinmen.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 matsu.gov.tw": {
    "ok": true,
@@ -151,7 +151,7 @@
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "13 則"
+   "note": "8 則"
   },
   "_原文無法讀取的網站（未收錄）": {
    "ok": true,
