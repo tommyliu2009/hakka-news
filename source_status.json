@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 05:04",
+ "updated": "2026-12-16 05:02",
  "sources": {
   "內政部移民署": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "中央社-政治": {
    "ok": true,
-   "note": "20 則，相關 1"
+   "note": "20 則，相關 0"
   },
   "中央社-社會": {
    "ok": true,
@@ -39,15 +39,15 @@
   },
   "官方/中央社索引 (site:gov.tw)": {
    "ok": true,
-   "note": "候選 59 則"
+   "note": "候選 85 則"
   },
   "官方/中央社索引 (site:cna.com.tw)": {
    "ok": true,
-   "note": "候選 13 則"
+   "note": "候選 11 則"
   },
   "官方/中央社索引 (site:hakka.gov.tw)": {
    "ok": true,
-   "note": "候選 35 則"
+   "note": "候選 59 則"
   },
   "官方/中央社索引 (site:gov.taipei)": {
    "ok": false,
@@ -59,7 +59,7 @@
   },
   "索引 tycg.gov.tw": {
    "ok": true,
-   "note": "相關 4"
+   "note": "相關 2"
   },
   "索引 taichung.gov.tw": {
    "ok": true,
@@ -67,11 +67,11 @@
   },
   "索引 tainan.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 0"
   },
   "索引 kcg.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 klcg.gov.tw": {
    "ok": true,
@@ -83,11 +83,11 @@
   },
   "索引 hsinchu.gov.tw": {
    "ok": true,
-   "note": "相關 0"
+   "note": "相關 1"
   },
   "索引 miaoli.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 chcg.gov.tw": {
    "ok": true,
@@ -99,7 +99,7 @@
   },
   "索引 yunlin.gov.tw": {
    "ok": true,
-   "note": "相關 1"
+   "note": "相關 0"
   },
   "索引 chiayi.gov.tw": {
    "ok": true,
@@ -119,7 +119,7 @@
   },
   "索引 hl.gov.tw": {
    "ok": true,
-   "note": "相關 2"
+   "note": "相關 4"
   },
   "索引 taitung.gov.tw": {
    "ok": true,
@@ -151,11 +151,11 @@
   },
   "_原文取不到發布日（未收錄）": {
    "ok": true,
-   "note": "9 則"
+   "note": "11 則"
   },
   "_原文無法讀取的網站（未收錄）": {
-   "ok": false,
-   "note": "www.yunlin.gov.tw 1則(HTTP 403)"
+   "ok": true,
+   "note": ""
   }
  }
 }
